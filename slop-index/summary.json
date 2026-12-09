@@ -1,0 +1,292 @@
+{
+  "v5s2": {
+    "n": 1107,
+    "scores": {
+      "overall": 14.3,
+      "overall_exact": 14.302317522286094,
+      "email": 10.8,
+      "social": 25.7,
+      "essay": 8.7,
+      "slack": 12.1,
+      "conciseness": 15.8,
+      "templating": 7.1,
+      "rhythm": 0.0,
+      "tells": 32.8,
+      "per_domain_axes": {
+        "email": {
+          "conciseness": 12.017951473477789,
+          "templating": 6.666666666666666,
+          "rhythm": 0.0,
+          "tells": 30.76923076923077
+        },
+        "social": {
+          "conciseness": 40.833499233026544,
+          "templating": 6.746031746031747,
+          "rhythm": null,
+          "tells": 28.085937771893835
+        },
+        "essay": {
+          "conciseness": 1.0241245136186772,
+          "templating": 6.481705135086778,
+          "rhythm": null,
+          "tells": 30.792992257125402
+        },
+        "slack": {
+          "conciseness": 9.234567901234568,
+          "templating": 8.641975308641975,
+          "rhythm": 0.0,
+          "tells": 41.666666666666664
+        }
+      }
+    },
+    "no_story": {
+      "overall": 11.8,
+      "overall_exact": 11.768772715369362,
+      "email": 10.8,
+      "social": 15.5,
+      "essay": 8.7,
+      "slack": 12.1,
+      "conciseness": 9.8,
+      "templating": 7.3,
+      "rhythm": 0.0,
+      "tells": 33.0,
+      "per_domain_axes": {
+        "email": {
+          "conciseness": 12.017951473477789,
+          "templating": 6.666666666666666,
+          "rhythm": 0.0,
+          "tells": 30.76923076923077
+        },
+        "social": {
+          "conciseness": 16.95829831932773,
+          "templating": 7.264957264957264,
+          "rhythm": null,
+          "tells": 28.707932985116436
+        },
+        "essay": {
+          "conciseness": 1.0241245136186772,
+          "templating": 6.481705135086778,
+          "rhythm": null,
+          "tells": 30.792992257125402
+        },
+        "slack": {
+          "conciseness": 9.234567901234568,
+          "templating": 8.641975308641975,
+          "rhythm": 0.0,
+          "tells": 41.666666666666664
+        }
+      }
+    },
+    "board": {
+      "raw_rank": 1,
+      "mech_rank": 1,
+      "comp_active_rank": 4,
+      "mech_norm": 16.8,
+      "comp_neutral": 30.1,
+      "comp_at_prose_elo": 10.1,
+      "elo_needed_for_1": 1561,
+      "norm_axes": {
+        "sC": 25.1,
+        "sT": 0.0,
+        "sR": 0.0,
+        "sTe": 42.2
+      },
+      "prose_comp": 22.3
+    },
+    "blind": {
+      "prose": 4.07,
+      "natural": 4.94,
+      "substance": 4.36
+    }
+  },
+  "v6.3_prefix": {
+    "n": 1086,
+    "scores": {
+      "overall": 16.0,
+      "overall_exact": 16.029871155506534,
+      "email": 10.6,
+      "social": 30.0,
+      "essay": 11.8,
+      "slack": 11.7,
+      "conciseness": 15.6,
+      "templating": 10.7,
+      "rhythm": 0.0,
+      "tells": 35.1,
+      "per_domain_axes": {
+        "email": {
+          "conciseness": 12.068323664639454,
+          "templating": 7.407407407407408,
+          "rhythm": 0.0,
+          "tells": 27.88876805132009
+        },
+        "social": {
+          "conciseness": 39.484170804302465,
+          "templating": 11.147486772486772,
+          "rhythm": null,
+          "tells": 45.68268530074464
+        },
+        "essay": {
+          "conciseness": 1.177877814914852,
+          "templating": 13.452380952380954,
+          "rhythm": null,
+          "tells": 33.333333333333336
+        },
+        "slack": {
+          "conciseness": 9.643304690297171,
+          "templating": 10.949257020851626,
+          "rhythm": 0.0,
+          "tells": 33.333333333333336
+        }
+      }
+    },
+    "no_story": {
+      "overall": 13.3,
+      "overall_exact": 13.253438074807192,
+      "email": 10.6,
+      "social": 18.9,
+      "essay": 11.8,
+      "slack": 11.7,
+      "conciseness": 10.2,
+      "templating": 10.9,
+      "rhythm": 0.0,
+      "tells": 32.4,
+      "per_domain_axes": {
+        "email": {
+          "conciseness": 12.068323664639454,
+          "templating": 7.407407407407408,
+          "rhythm": 0.0,
+          "tells": 27.88876805132009
+        },
+        "social": {
+          "conciseness": 17.976511886806005,
+          "templating": 11.965811965811966,
+          "rhythm": null,
+          "tells": 35.0
+        },
+        "essay": {
+          "conciseness": 1.177877814914852,
+          "templating": 13.452380952380954,
+          "rhythm": null,
+          "tells": 33.333333333333336
+        },
+        "slack": {
+          "conciseness": 9.643304690297171,
+          "templating": 10.949257020851626,
+          "rhythm": 0.0,
+          "tells": 33.333333333333336
+        }
+      }
+    },
+    "board": {
+      "raw_rank": 1,
+      "mech_rank": 1,
+      "comp_active_rank": 4,
+      "mech_norm": 18.5,
+      "comp_neutral": 31.1,
+      "comp_at_prose_elo": 11.1,
+      "elo_needed_for_1": 1571,
+      "norm_axes": {
+        "sC": 24.8,
+        "sT": 0.0,
+        "sR": 0.0,
+        "sTe": 49.1
+      },
+      "prose_comp": 21.9
+    },
+    "blind": {
+      "prose": 4.11,
+      "natural": 4.97,
+      "substance": 4.42
+    },
+    "ranks_88": {
+      "overall": 1,
+      "email": 1,
+      "social": 45,
+      "essay": 1,
+      "slack": 1,
+      "conciseness": 61,
+      "templating": 1,
+      "rhythm": 1,
+      "tells": 52
+    }
+  },
+  "v6.3_fixed": {
+    "commit": "e4c406b",
+    "serving": "v3 FP8-exact",
+    "n": 1068,
+    "attempted": 1113,
+    "per_domain_n": {
+      "social": 277,
+      "email": 300,
+      "essay": 257,
+      "slack": 234
+    },
+    "errors": {
+      "empty result": 39,
+      "service unavailable (429)": 6
+    },
+    "scores": {
+      "overall": 11.3,
+      "overall_exact": 11.34189668190794,
+      "email": 12.1,
+      "social": 13.6,
+      "essay": 10.5,
+      "slack": 9.1,
+      "conciseness": 4.0,
+      "templating": 15.5,
+      "rhythm": 0.0,
+      "tells": 27.1,
+      "per_domain_axes": {
+        "email": {
+          "conciseness": 12.885671808698124,
+          "templating": 12.592592592592593,
+          "rhythm": 0.0,
+          "tells": 25.630645016262783
+        },
+        "social": {
+          "conciseness": 2.102038649394776,
+          "templating": 16.312432268757572,
+          "rhythm": null,
+          "tells": 35.0
+        },
+        "essay": {
+          "conciseness": 1.1126989741775735,
+          "templating": 8.307894333256655,
+          "rhythm": null,
+          "tells": 36.778074313291924
+        },
+        "slack": {
+          "conciseness": 0.0,
+          "templating": 24.921016483516482,
+          "rhythm": 0.0,
+          "tells": 11.076419996698634
+        }
+      }
+    },
+    "ranks_88": {
+      "overall": 1,
+      "email": 1,
+      "social": 2,
+      "essay": 1,
+      "slack": 1,
+      "conciseness": 25,
+      "templating": 1,
+      "rhythm": 1,
+      "tells": 12
+    },
+    "mech_norm": 7.7,
+    "mech_norm_rank": 1,
+    "norm_axes": {
+      "sC": 6.0,
+      "sT": 0.0,
+      "sR": 0.0,
+      "sTe": 25.0
+    },
+    "comp_neutral": 24.6,
+    "blind": {
+      "prose": 4.18,
+      "natural": 4.98,
+      "substance": 4.42
+    }
+  }
+}

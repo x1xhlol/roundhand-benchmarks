@@ -1,0 +1,85 @@
+{
+  "tag": "prod_raw",
+  "label": "Roundhand 1.1 + story-v1 (raw 1-shot)",
+  "fooled": 88,
+  "readings": 296,
+  "pct": 29.7,
+  "ci95": [
+    24.8,
+    35.2
+  ],
+  "by_judge": {
+    "opus": {
+      "n": 100,
+      "fooled": 29
+    },
+    "sol": {
+      "n": 100,
+      "fooled": 38
+    },
+    "carbon": {
+      "n": 96,
+      "fooled": 21
+    }
+  },
+  "by_kind": {
+    "academic or technical writing": {
+      "fooled": 3,
+      "n": 6,
+      "pct": 50.0
+    },
+    "business, organisation or announcement": {
+      "fooled": 14,
+      "n": 30,
+      "pct": 46.7
+    },
+    "explainer or feature on science, health, history or culture": {
+      "fooled": 6,
+      "n": 30,
+      "pct": 20.0
+    },
+    "how-to, guide or advice": {
+      "fooled": 9,
+      "n": 30,
+      "pct": 30.0
+    },
+    "letter, speech or tribute": {
+      "fooled": 5,
+      "n": 20,
+      "pct": 25.0
+    },
+    "news report": {
+      "fooled": 8,
+      "n": 28,
+      "pct": 28.6
+    },
+    "opinion or commentary": {
+      "fooled": 8,
+      "n": 30,
+      "pct": 26.7
+    },
+    "personal blog post or personal essay": {
+      "fooled": 15,
+      "n": 30,
+      "pct": 50.0
+    },
+    "review of a product, place, book, film or game": {
+      "fooled": 6,
+      "n": 30,
+      "pct": 20.0
+    },
+    "short story": {
+      "fooled": 10,
+      "n": 54,
+      "pct": 18.5
+    },
+    "travel writing": {
+      "fooled": 4,
+      "n": 8,
+      "pct": 50.0
+    }
+  },
+  "cost_usd": 0.0,
+  "new_calls": 0,
+  "elapsed_s": 0.0
+}

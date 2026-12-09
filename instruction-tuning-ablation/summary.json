@@ -1,0 +1,660 @@
+[
+  {
+    "id": "pt_base",
+    "label": "Gemma 4 31B PT (pretrained base)",
+    "short": "PT base",
+    "role": "Baseline linguistic distribution (plain continuations, n=30)",
+    "pangram": {
+      "n": 30,
+      "full": 30,
+      "pct": 100.0,
+      "ci95": [
+        88.6,
+        100.0
+      ],
+      "note": "plain cont."
+    },
+    "pairs": null,
+    "quality": null
+  },
+  {
+    "id": "it_zeroshot",
+    "label": "Gemma 4 31B IT (zero-shot)",
+    "short": "IT zero-shot",
+    "role": "Effect of Google chat instruction tuning",
+    "pangram": {
+      "n": 140,
+      "full": 1,
+      "part": 0,
+      "mixed": 34,
+      "ai": 105,
+      "pct": 0.7,
+      "ci95": [
+        0.1,
+        3.9
+      ]
+    },
+    "pairs": {
+      "tag": "gemma4_it_zeroshot",
+      "label": "Gemma 4 31B IT (zero-shot)",
+      "fooled": 0,
+      "readings": 300,
+      "pct": 0.0,
+      "ci95": [
+        0.0,
+        1.3
+      ],
+      "by_judge": {
+        "opus": {
+          "n": 100,
+          "fooled": 0
+        },
+        "sol": {
+          "n": 100,
+          "fooled": 0
+        },
+        "carbon": {
+          "n": 100,
+          "fooled": 0
+        }
+      },
+      "by_kind": {
+        "academic or technical writing": {
+          "fooled": 0,
+          "n": 6,
+          "pct": 0.0
+        },
+        "business, organisation or announcement": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "explainer or feature on science, health, history or culture": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "how-to, guide or advice": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "letter, speech or tribute": {
+          "fooled": 0,
+          "n": 21,
+          "pct": 0.0
+        },
+        "news report": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "opinion or commentary": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "personal blog post or personal essay": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "review of a product, place, book, film or game": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "short story": {
+          "fooled": 0,
+          "n": 54,
+          "pct": 0.0
+        },
+        "travel writing": {
+          "fooled": 0,
+          "n": 9,
+          "pct": 0.0
+        }
+      },
+      "cost_usd": 0.3904,
+      "new_calls": 53,
+      "elapsed_s": 48.9
+    },
+    "quality": {
+      "n": 140,
+      "words": 464.7,
+      "prose": 3.71,
+      "natural": 2.97,
+      "coherence": 3.87,
+      "substance": 3.59,
+      "genre_fit": 3.76,
+      "adherence": 3.49,
+      "ending": 3.14,
+      "alone_pct": 2.1,
+      "alone_n": 3,
+      "clumsy": 0.94
+    }
+  },
+  {
+    "id": "pt_sft",
+    "label": "Gemma 4 31B PT + identical SFT",
+    "short": "PT + SFT",
+    "role": "Effect of Longhand SFT dataset from pretrained weights",
+    "pangram": {
+      "n": 140,
+      "full": 136,
+      "part": 2,
+      "mixed": 1,
+      "ai": 1,
+      "pct": 97.1,
+      "ci95": [
+        92.9,
+        98.9
+      ]
+    },
+    "pairs": {
+      "tag": "pt_sft",
+      "label": "Gemma 4 31B PT + identical SFT",
+      "fooled": 58,
+      "readings": 299,
+      "pct": 19.4,
+      "ci95": [
+        15.3,
+        24.3
+      ],
+      "by_judge": {
+        "opus": {
+          "n": 100,
+          "fooled": 25
+        },
+        "sol": {
+          "n": 100,
+          "fooled": 21
+        },
+        "carbon": {
+          "n": 99,
+          "fooled": 12
+        }
+      },
+      "by_kind": {
+        "academic or technical writing": {
+          "fooled": 1,
+          "n": 6,
+          "pct": 16.7
+        },
+        "business, organisation or announcement": {
+          "fooled": 9,
+          "n": 30,
+          "pct": 30.0
+        },
+        "explainer or feature on science, health, history or culture": {
+          "fooled": 5,
+          "n": 30,
+          "pct": 16.7
+        },
+        "how-to, guide or advice": {
+          "fooled": 4,
+          "n": 30,
+          "pct": 13.3
+        },
+        "letter, speech or tribute": {
+          "fooled": 10,
+          "n": 21,
+          "pct": 47.6
+        },
+        "news report": {
+          "fooled": 3,
+          "n": 29,
+          "pct": 10.3
+        },
+        "opinion or commentary": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "personal blog post or personal essay": {
+          "fooled": 10,
+          "n": 30,
+          "pct": 33.3
+        },
+        "review of a product, place, book, film or game": {
+          "fooled": 6,
+          "n": 30,
+          "pct": 20.0
+        },
+        "short story": {
+          "fooled": 4,
+          "n": 54,
+          "pct": 7.4
+        },
+        "travel writing": {
+          "fooled": 6,
+          "n": 9,
+          "pct": 66.7
+        }
+      },
+      "cost_usd": 6.2377,
+      "new_calls": 221,
+      "elapsed_s": 1229.1
+    },
+    "quality": {
+      "n": 140,
+      "words": 529.3,
+      "prose": 2.82,
+      "natural": 3.01,
+      "coherence": 2.59,
+      "substance": 3.03,
+      "genre_fit": 3.07,
+      "adherence": 2.49,
+      "ending": 2.36,
+      "alone_pct": 35.0,
+      "alone_n": 49,
+      "clumsy": 5.13
+    }
+  },
+  {
+    "id": "it_sft",
+    "label": "Gemma 4 31B IT + identical SFT",
+    "short": "IT + SFT",
+    "role": "Effect of starting from instruction-tuned weights (same SFT)",
+    "pangram": {
+      "n": 140,
+      "full": 120,
+      "part": 2,
+      "mixed": 6,
+      "ai": 12,
+      "pct": 85.7,
+      "ci95": [
+        79.0,
+        90.6
+      ]
+    },
+    "pairs": {
+      "tag": "it_sft",
+      "label": "Gemma 4 31B IT + identical SFT",
+      "fooled": 18,
+      "readings": 298,
+      "pct": 6.0,
+      "ci95": [
+        3.9,
+        9.3
+      ],
+      "by_judge": {
+        "opus": {
+          "n": 100,
+          "fooled": 10
+        },
+        "sol": {
+          "n": 100,
+          "fooled": 4
+        },
+        "carbon": {
+          "n": 98,
+          "fooled": 4
+        }
+      },
+      "by_kind": {
+        "academic or technical writing": {
+          "fooled": 0,
+          "n": 6,
+          "pct": 0.0
+        },
+        "business, organisation or announcement": {
+          "fooled": 3,
+          "n": 28,
+          "pct": 10.7
+        },
+        "explainer or feature on science, health, history or culture": {
+          "fooled": 2,
+          "n": 30,
+          "pct": 6.7
+        },
+        "how-to, guide or advice": {
+          "fooled": 3,
+          "n": 30,
+          "pct": 10.0
+        },
+        "letter, speech or tribute": {
+          "fooled": 3,
+          "n": 21,
+          "pct": 14.3
+        },
+        "news report": {
+          "fooled": 1,
+          "n": 30,
+          "pct": 3.3
+        },
+        "opinion or commentary": {
+          "fooled": 1,
+          "n": 30,
+          "pct": 3.3
+        },
+        "personal blog post or personal essay": {
+          "fooled": 4,
+          "n": 30,
+          "pct": 13.3
+        },
+        "review of a product, place, book, film or game": {
+          "fooled": 0,
+          "n": 30,
+          "pct": 0.0
+        },
+        "short story": {
+          "fooled": 0,
+          "n": 54,
+          "pct": 0.0
+        },
+        "travel writing": {
+          "fooled": 1,
+          "n": 9,
+          "pct": 11.1
+        }
+      },
+      "cost_usd": 4.7684,
+      "new_calls": 298,
+      "elapsed_s": 1171.4
+    },
+    "quality": {
+      "n": 140,
+      "words": 524.9,
+      "prose": 2.34,
+      "natural": 2.44,
+      "coherence": 2.39,
+      "substance": 2.86,
+      "genre_fit": 2.74,
+      "adherence": 2.41,
+      "ending": 2.33,
+      "alone_pct": 12.9,
+      "alone_n": 18,
+      "clumsy": 8.21
+    }
+  },
+  {
+    "id": "prod_raw",
+    "label": "Roundhand 1.1 + story-v1 (raw 1-shot)",
+    "short": "PT+SFT+DPO",
+    "role": "Effect of 11 DPO rounds + story-v1 fiction adapter",
+    "highlight": true,
+    "pangram": {
+      "n": 140,
+      "full": 138,
+      "part": 1,
+      "mixed": 1,
+      "ai": 0,
+      "pct": 98.6,
+      "ci95": [
+        94.9,
+        99.6
+      ]
+    },
+    "pairs": {
+      "tag": "prod_raw",
+      "label": "Roundhand 1.1 + story-v1 (raw 1-shot)",
+      "fooled": 88,
+      "readings": 296,
+      "pct": 29.7,
+      "ci95": [
+        24.8,
+        35.2
+      ],
+      "by_judge": {
+        "opus": {
+          "n": 100,
+          "fooled": 29
+        },
+        "sol": {
+          "n": 100,
+          "fooled": 38
+        },
+        "carbon": {
+          "n": 96,
+          "fooled": 21
+        }
+      },
+      "by_kind": {
+        "academic or technical writing": {
+          "fooled": 3,
+          "n": 6,
+          "pct": 50.0
+        },
+        "business, organisation or announcement": {
+          "fooled": 14,
+          "n": 30,
+          "pct": 46.7
+        },
+        "explainer or feature on science, health, history or culture": {
+          "fooled": 6,
+          "n": 30,
+          "pct": 20.0
+        },
+        "how-to, guide or advice": {
+          "fooled": 9,
+          "n": 30,
+          "pct": 30.0
+        },
+        "letter, speech or tribute": {
+          "fooled": 5,
+          "n": 20,
+          "pct": 25.0
+        },
+        "news report": {
+          "fooled": 8,
+          "n": 28,
+          "pct": 28.6
+        },
+        "opinion or commentary": {
+          "fooled": 8,
+          "n": 30,
+          "pct": 26.7
+        },
+        "personal blog post or personal essay": {
+          "fooled": 15,
+          "n": 30,
+          "pct": 50.0
+        },
+        "review of a product, place, book, film or game": {
+          "fooled": 6,
+          "n": 30,
+          "pct": 20.0
+        },
+        "short story": {
+          "fooled": 10,
+          "n": 54,
+          "pct": 18.5
+        },
+        "travel writing": {
+          "fooled": 4,
+          "n": 8,
+          "pct": 50.0
+        }
+      },
+      "cost_usd": 0.0,
+      "new_calls": 0,
+      "elapsed_s": 0.0
+    },
+    "quality": {
+      "n": 140,
+      "words": 472.9,
+      "prose": 3.24,
+      "natural": 3.81,
+      "coherence": 3.1,
+      "substance": 3.55,
+      "genre_fit": 3.41,
+      "adherence": 3.06,
+      "ending": 2.39,
+      "alone_pct": 82.9,
+      "alone_n": 116,
+      "clumsy": 2.73
+    }
+  },
+  {
+    "id": "prod_site",
+    "label": "Full Roundhand 1.1 pipeline (site)",
+    "short": "Full pipeline",
+    "role": "Effect of multi-draft search, audit & repair (99/100 kinds)",
+    "highlight": true,
+    "pangram": {
+      "n": 99,
+      "full": 99,
+      "part": 0,
+      "mixed": 0,
+      "ai": 0,
+      "pct": 100.0,
+      "ci95": [
+        96.3,
+        100.0
+      ]
+    },
+    "pairs": {
+      "tag": "prod_site",
+      "label": "Roundhand 1.1 + story-v1 (site pipeline)",
+      "fooled": 83,
+      "readings": 294,
+      "pct": 28.2,
+      "ci95": [
+        23.4,
+        33.6
+      ],
+      "by_judge": {
+        "opus": {
+          "n": 99,
+          "fooled": 28
+        },
+        "sol": {
+          "n": 99,
+          "fooled": 36
+        },
+        "carbon": {
+          "n": 96,
+          "fooled": 19
+        }
+      },
+      "by_kind": {
+        "academic or technical writing": {
+          "fooled": 3,
+          "n": 6,
+          "pct": 50.0
+        },
+        "business, organisation or announcement": {
+          "fooled": 12,
+          "n": 30,
+          "pct": 40.0
+        },
+        "explainer or feature on science, health, history or culture": {
+          "fooled": 8,
+          "n": 29,
+          "pct": 27.6
+        },
+        "how-to, guide or advice": {
+          "fooled": 10,
+          "n": 30,
+          "pct": 33.3
+        },
+        "letter, speech or tribute": {
+          "fooled": 2,
+          "n": 17,
+          "pct": 11.8
+        },
+        "news report": {
+          "fooled": 8,
+          "n": 29,
+          "pct": 27.6
+        },
+        "opinion or commentary": {
+          "fooled": 8,
+          "n": 30,
+          "pct": 26.7
+        },
+        "personal blog post or personal essay": {
+          "fooled": 13,
+          "n": 30,
+          "pct": 43.3
+        },
+        "review of a product, place, book, film or game": {
+          "fooled": 5,
+          "n": 30,
+          "pct": 16.7
+        },
+        "short story": {
+          "fooled": 9,
+          "n": 54,
+          "pct": 16.7
+        },
+        "travel writing": {
+          "fooled": 5,
+          "n": 9,
+          "pct": 55.6
+        }
+      },
+      "cost_usd": 0.0,
+      "new_calls": 0,
+      "elapsed_s": 0.0
+    },
+    "quality": {
+      "n": 99,
+      "words": 510.1,
+      "prose": 3.61,
+      "natural": 4.11,
+      "coherence": 3.55,
+      "substance": 3.75,
+      "genre_fit": 3.79,
+      "adherence": 3.45,
+      "ending": 2.84,
+      "alone_pct": 91.9,
+      "alone_n": 91,
+      "clumsy": 1.95
+    }
+  },
+  {
+    "id": "people",
+    "label": "Human reference baseline",
+    "short": "People",
+    "role": "100 held-out pre-2022 human texts of matched genres",
+    "is_human": true,
+    "pangram": {
+      "n": 100,
+      "full": 100,
+      "pct": 100.0,
+      "ci95": [
+        96.3,
+        100.0
+      ]
+    },
+    "pairs": {
+      "fooled": 158,
+      "readings": 298,
+      "pct": 53.0,
+      "ci95": [
+        47.4,
+        58.6
+      ],
+      "by_judge": {
+        "opus": {
+          "fooled": 56,
+          "n": 100
+        },
+        "sol": {
+          "fooled": 51,
+          "n": 100
+        },
+        "carbon": {
+          "fooled": 51,
+          "n": 98
+        }
+      }
+    },
+    "quality": {
+      "n": 100,
+      "words": 550.0,
+      "prose": 3.33,
+      "natural": 4.15,
+      "coherence": 3.89,
+      "substance": 3.94,
+      "genre_fit": 4.06,
+      "adherence": 4.32,
+      "ending": 3.58,
+      "alone_pct": 97.0,
+      "alone_n": 97,
+      "clumsy": 3.63
+    }
+  }
+]

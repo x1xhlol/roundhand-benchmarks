@@ -1,0 +1,47 @@
+{
+  "benchmark_dates": {
+    "launch_v1_and_flagships": "2026-12-05",
+    "roundhand_1.1_base": "2026-12-08",
+    "roundhand_1.1_prod_with_story_v1": "2026-12-09"
+  },
+  "detector": {
+    "provider": "Pangram Labs",
+    "version": "pangram-4.1",
+    "fully_human_rule": "prediction_short == 'Human' and fraction_human >= 0.9999"
+  },
+  "blind_pair_judges": [
+    {
+      "tag": "opus",
+      "model_id": "anthropic/claude-opus-5.5",
+      "label": "Claude Opus 5.5"
+    },
+    {
+      "tag": "sol",
+      "model_id": "openai/gpt-6.2-sol",
+      "label": "GPT-6.2 Sol"
+    },
+    {
+      "tag": "carbon",
+      "model_id": "google/gemini-4-carbon",
+      "label": "Gemini 4 Carbon"
+    }
+  ],
+  "roundhand_raw_decoding": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "min_p": null,
+    "ban_dash": false,
+    "length_control": "min_words=int(0.9*target)+2, end_words=target, stop_words=int(1.1*target), end_bias=12",
+    "serving_quantization": "FP8 exact pre-quantized (KL=0.0 vs bf16)",
+    "fiction_adapter": "story-v1 (LoRA r=16, alpha=8, applied to 18 short story prompts only)"
+  },
+  "flagship_models": {
+    "claude-fable-5.2": "anthropic/claude-fable-5.2",
+    "gpt-6.2-astra": "openai/gpt-6.2-astra",
+    "gemini-4-argon": "google/gemini-4-argon",
+    "grok-4.7": "x-ai/grok-4.7",
+    "deepseek-v4-pro": "deepseek/deepseek-v4-pro-0813",
+    "kimi-k3.1-pro": "moonshotai/kimi-k3.1-pro",
+    "gemma-4-31b-it-zeroshot": "google/gemma-4-31b-it"
+  }
+}

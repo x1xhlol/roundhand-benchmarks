@@ -1,0 +1,85 @@
+{
+  "tag": "it_sft",
+  "label": "Gemma 4 31B IT + identical SFT",
+  "fooled": 18,
+  "readings": 298,
+  "pct": 6.0,
+  "ci95": [
+    3.9,
+    9.3
+  ],
+  "by_judge": {
+    "opus": {
+      "n": 100,
+      "fooled": 10
+    },
+    "sol": {
+      "n": 100,
+      "fooled": 4
+    },
+    "carbon": {
+      "n": 98,
+      "fooled": 4
+    }
+  },
+  "by_kind": {
+    "academic or technical writing": {
+      "fooled": 0,
+      "n": 6,
+      "pct": 0.0
+    },
+    "business, organisation or announcement": {
+      "fooled": 3,
+      "n": 28,
+      "pct": 10.7
+    },
+    "explainer or feature on science, health, history or culture": {
+      "fooled": 2,
+      "n": 30,
+      "pct": 6.7
+    },
+    "how-to, guide or advice": {
+      "fooled": 3,
+      "n": 30,
+      "pct": 10.0
+    },
+    "letter, speech or tribute": {
+      "fooled": 3,
+      "n": 21,
+      "pct": 14.3
+    },
+    "news report": {
+      "fooled": 1,
+      "n": 30,
+      "pct": 3.3
+    },
+    "opinion or commentary": {
+      "fooled": 1,
+      "n": 30,
+      "pct": 3.3
+    },
+    "personal blog post or personal essay": {
+      "fooled": 4,
+      "n": 30,
+      "pct": 13.3
+    },
+    "review of a product, place, book, film or game": {
+      "fooled": 0,
+      "n": 30,
+      "pct": 0.0
+    },
+    "short story": {
+      "fooled": 0,
+      "n": 54,
+      "pct": 0.0
+    },
+    "travel writing": {
+      "fooled": 1,
+      "n": 9,
+      "pct": 11.1
+    }
+  },
+  "cost_usd": 4.7684,
+  "new_calls": 298,
+  "elapsed_s": 1171.4
+}

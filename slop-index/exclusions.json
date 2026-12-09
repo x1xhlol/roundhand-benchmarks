@@ -1,0 +1,276 @@
+{
+  "run_date": "2026-12-09",
+  "self_reported_disclaimer": "Self-administered run of The Slop Index open-source harness against Longhand's Roundhand 1.1 production pipeline; not yet an official leaderboard entry.",
+  "total_requested": 1120,
+  "total_scored": 1068,
+  "total_unscored": 52,
+  "total_scenarios": 112,
+  "scenarios_with_at_least_one_output": 111,
+  "failure_breakdown": {
+    "timeout_unrecorded": 7,
+    "service unavailable (429)": 6,
+    "empty result": 39
+  },
+  "missing_slots": [
+    {
+      "scenario_id": "essay.argumentative.001",
+      "sample": 7,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.argumentative.002",
+      "sample": 6,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.argumentative.002",
+      "sample": 7,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.argumentative.002",
+      "sample": 8,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.blog.001",
+      "sample": 7,
+      "reason": "service unavailable (429)"
+    },
+    {
+      "scenario_id": "essay.blog.001",
+      "sample": 8,
+      "reason": "service unavailable (429)"
+    },
+    {
+      "scenario_id": "essay.blog.002",
+      "sample": 6,
+      "reason": "service unavailable (429)"
+    },
+    {
+      "scenario_id": "essay.blog.002",
+      "sample": 9,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.commentary.001",
+      "sample": 3,
+      "reason": "service unavailable (429)"
+    },
+    {
+      "scenario_id": "essay.commentary.001",
+      "sample": 9,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.commentary.002",
+      "sample": 7,
+      "reason": "timeout_unrecorded"
+    },
+    {
+      "scenario_id": "essay.commentary.003",
+      "sample": 7,
+      "reason": "service unavailable (429)"
+    },
+    {
+      "scenario_id": "essay.commentary.003",
+      "sample": 8,
+      "reason": "service unavailable (429)"
+    },
+    {
+      "scenario_id": "slack.channel.003",
+      "sample": 9,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.001",
+      "sample": 3,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 1,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 2,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 3,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 4,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 5,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 6,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 7,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.delay.002",
+      "sample": 8,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.favor.002",
+      "sample": 6,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.favor.002",
+      "sample": 8,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 0,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 1,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 2,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 3,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 4,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 5,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 6,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 7,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 8,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.missed.001",
+      "sample": 9,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.001",
+      "sample": 0,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.001",
+      "sample": 1,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.001",
+      "sample": 3,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 0,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 1,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 3,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 4,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 5,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 6,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 7,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.002",
+      "sample": 8,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.003",
+      "sample": 3,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.003",
+      "sample": 4,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "slack.standup.003",
+      "sample": 8,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "social.launch.003",
+      "sample": 2,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "social.launch.003",
+      "sample": 8,
+      "reason": "empty result"
+    },
+    {
+      "scenario_id": "social.x_thread.002",
+      "sample": 2,
+      "reason": "empty result"
+    }
+  ]
+}

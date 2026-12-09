@@ -1,0 +1,1721 @@
+{
+  "label": "People (100 human reference pieces)",
+  "n": 100,
+  "mean_words": 550.0,
+  "means": {
+    "prose": 3.33,
+    "natural": 4.15,
+    "coherence": 3.89,
+    "substance": 3.94,
+    "genre_fit": 4.06,
+    "adherence": 4.32,
+    "ending": 3.58
+  },
+  "alone_human": 97,
+  "alone_human_pct": 97.0,
+  "clumsy_mean": 3.63,
+  "strung_mean": 0.11,
+  "elapsed_s": 59.4,
+  "rows": [
+    {
+      "id": "fw-d23e8ab7-b9e",
+      "words": 736,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Manufacturer-specific specifications and terminal-measurement guidance are useful and concrete, but grammatical lapses, wordiness, and a reference to an absent table excerpt weaken presentation."
+      }
+    },
+    {
+      "id": "wp-00001-20408",
+      "words": 417,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "The soap-inspection promotion gag and irritable voice work well, but clumsy punctuation weakens the prose and the Halloween party’s Hell theme is entirely absent."
+      }
+    },
+    {
+      "id": "wp-00001-88187",
+      "words": 606,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "The beast’s soothing intimacy creates effective dread, but several awkward expressions weaken the prose, and the sister’s monstrosity remains largely unsubstantiated."
+      }
+    },
+    {
+      "id": "wp-00001-121452",
+      "words": 398,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The practical corpse-handling voice and eyebrow gag deliver genuine dark comedy, but overwritten opening alliteration delays the action and the confrontation remains mostly offstage."
+      }
+    },
+    {
+      "id": "wp-00000-99306",
+      "words": 519,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The bitter fairy-tale voice has character, but vague magical mechanics and an underdeveloped rival make the murderous ending feel insufficiently earned."
+      }
+    },
+    {
+      "id": "wp-00001-116112",
+      "words": 923,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The intimate, profane voice and final resurrection deliver effective horror, but repetitive filler and summarized miracles weaken the confession’s psychological depth."
+      }
+    },
+    {
+      "id": "wp-00000-126746",
+      "words": 835,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The circular ending neatly pays off the setup, but typo-ridden prose and stacked bigotry jokes make the emotional turn feel glib."
+      }
+    },
+    {
+      "id": "wp-00000-64539",
+      "words": 323,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete magical mishaps and the successful-date twist deliver genuine humor, but typos, strained idioms, and occasionally muddled phrasing keep the monologue below publishable polish."
+      }
+    },
+    {
+      "id": "wp-00000-119962",
+      "words": 355,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Vivid crossover gags and a satisfying comic reversal carry the story, though exposition-heavy narration leaves the action and characters somewhat thin."
+      }
+    },
+    {
+      "id": "wp-00001-92533",
+      "words": 597,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 2,
+        "notes": "Vivid childhood memories and an effective final turn anchor the monologue, but bombastic rhetoric, shaky astronomy, and no identifiable incurable disease weaken it."
+      }
+    },
+    {
+      "id": "wp-00001-127504",
+      "words": 1119,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 7,
+        "strung_count": 1,
+        "notes": "Inventive shipboard detail and Suran’s divided love give the fear emotional weight, but strained syntax, ambiguous fragments, and proofreading errors interrupt the lyricism."
+      }
+    },
+    {
+      "id": "wp-00000-91733",
+      "words": 333,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The intimate voice and final refusal carry emotional weight, but grammatical slips, tense drift, and implausibly rapid Tylenol effects weaken the execution."
+      }
+    },
+    {
+      "id": "wp-00001-127146",
+      "words": 495,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 10,
+        "strung_count": 1,
+        "notes": "Biblical imagery and jangling wedding rings create intimate dread, but awkward syntax, unclear references, and Sarah’s disappearance from focus weaken the emotional arc."
+      }
+    },
+    {
+      "id": "wp-00001-80821",
+      "words": 798,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 7,
+        "strung_count": 2,
+        "notes": "Lively banter and the fedora reveal give this personality, but comma splices weaken the prose and Greg’s unexplained rescue makes the resolution feel unearned."
+      }
+    },
+    {
+      "id": "wp-00001-2907",
+      "words": 857,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Concrete neighborhood details and a mordant closing callback work well, but awkward phrasing, unexplained backstory, and loose temporal framing weaken the story."
+      }
+    },
+    {
+      "id": "wp-00001-114274",
+      "words": 791,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 1,
+        "notes": "Rich’s defensive humor and Frank’s final exchange feel human and affecting, but the story omits the essential warning to stay out between one and two."
+      }
+    },
+    {
+      "id": "wp-00000-127681",
+      "words": 494,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 12,
+        "strung_count": 0,
+        "notes": "Specific military detail and sleep-deprived banter feel lived-in; repeated dialogue-punctuation errors, awkward phrasing, and Duarte’s unexplained name changes undermine otherwise effective storytelling."
+      }
+    },
+    {
+      "id": "wp-00000-4478",
+      "words": 410,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Casually oblivious coworkers provide effective comic contrast, but overexplained physical business slows the scene, and the Clippy reveal stops short of a satisfying payoff."
+      }
+    },
+    {
+      "id": "wp-00000-45903",
+      "words": 652,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The alien souvenir and keyhole landscape are memorable, but repeated explanatory digressions replace scenes and leave the cult encounter dramatically underdeveloped."
+      }
+    },
+    {
+      "id": "fw-c87cba3c-9a1",
+      "words": 377,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Concrete costs and family scenarios make the advice useful; repeated phrasing and a generic closing keep the prose competent rather than distinctive."
+      }
+    },
+    {
+      "id": "fw-7f17ee8d-8b0",
+      "words": 381,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Comprehensive coverage guidance and a clear promotional close are undermined by stiff legal phrasing and a reference to a waiver form that never appears."
+      }
+    },
+    {
+      "id": "fw-8250af98-056",
+      "words": 452,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Clear report descriptions and status guidance provide useful orientation, but generic promotional phrasing, an unlinked resource, and little actionable improvement advice weaken the onboarding."
+      }
+    },
+    {
+      "id": "fw-bab50811-5a6",
+      "words": 835,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Specific Haley anecdotes make the safety advice personal and credible, but clumsy sentences, minor grammatical errors, and a reference to an absent picture need editing."
+      }
+    },
+    {
+      "id": "fw-16c0bc66-382",
+      "words": 658,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete thresholds and procedural steps make this useful, but grammatical slips, an overstated payment-only rule, and a buried emergency exception weaken its precision and finish."
+      }
+    },
+    {
+      "id": "fw-043d158f-9f1",
+      "words": 417,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Practical, comprehensive guidance covers the renewal and subsidy risks well, but fragmentary section introductions and an unfinished byline make the article look insufficiently edited."
+      }
+    },
+    {
+      "id": "fw-a2cdaf58-3b5",
+      "words": 445,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Concrete study findings anchor useful travel-policy advice, but the legal distinction is underexplained, several phrases are awkward, and the ending lapses into boilerplate."
+      }
+    },
+    {
+      "id": "fw-124cb7f5-ddd",
+      "words": 380,
+      "judge": {
+        "prose": 5,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 5,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 5,
+        "alone": "person",
+        "clumsy_count": 0,
+        "strung_count": 0,
+        "notes": "Clear, complete support guidance covers every requirement; the system-requirements lead-in slightly blurs the distinction between viewing and editing."
+      }
+    },
+    {
+      "id": "fw-574d500c-49e",
+      "words": 742,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete practice steps and parent guidance are useful, but absolute claims about nerves and preparation undermine the advice and make the teacher’s voice unnecessarily punitive."
+      }
+    },
+    {
+      "id": "fw-f0305c67-2f1",
+      "words": 315,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 5,
+        "substance": 5,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 5,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Concrete reporting and purposeful quotes establish accountability and direct aid, but a missing “of” and “dispersed” for “disbursed” need copyediting."
+      }
+    },
+    {
+      "id": "fw-3fe2019e-10f",
+      "words": 414,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Brisk, fact-rich analysis connects tax incentives with portfolio pressures, but overstates Jersey’s role in Shire’s valuation and ends with a typo-marred promotional cross-reference."
+      }
+    },
+    {
+      "id": "fw-6c76e0e6-edb",
+      "words": 325,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Specific reporting and candid quotations give this an authentic news voice, though the opening repeats Vettel’s central claim and some quoted phrasing is awkward."
+      }
+    },
+    {
+      "id": "fw-21113cd4-98d",
+      "words": 584,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 5,
+        "substance": 5,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Direct quotations and clear chronology make the fact-check convincing; the redundant opening and editorial shorthand such as “half-apology” slightly weaken its precision."
+      }
+    },
+    {
+      "id": "fw-ac718b70-cf8",
+      "words": 503,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Authentic sports reporting traces the chances and decisive substitutions clearly, but “at the other end” introduces a factual inconsistency and the postponement sentence is overloaded."
+      }
+    },
+    {
+      "id": "fw-b598449f-0bc",
+      "words": 1008,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 5,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific craft details and family collaboration anchor an authentic local feature, though promotional adjectives, repetitive praise and occasional awkward phrasing blunt its editorial polish."
+      }
+    },
+    {
+      "id": "fw-162dd339-a3b",
+      "words": 367,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete reporting and practical prevention guidance fit the brief, but grammatical slips, “legions” for “lesions,” and ambiguous case-count comparisons need editing."
+      }
+    },
+    {
+      "id": "fw-80f52662-9b0",
+      "words": 795,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 5,
+        "substance": 5,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Concrete voter testimony and well-integrated political context make this convincing wire reporting; two conspicuous grammatical slips interrupt otherwise clean prose."
+      }
+    },
+    {
+      "id": "fw-305116d8-067",
+      "words": 330,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 5,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "A convincing local-news report with specific details and well-integrated quotes; the strained opening pun and awkward celebrity and Doric lists weaken otherwise clean prose."
+      }
+    },
+    {
+      "id": "fw-3eb708b0-14f",
+      "words": 372,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 5,
+        "substance": 5,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Comprehensive, accurate results suit university athletics reporting, but the recap exceeds the requested length and buries the second school record rather than leading with both."
+      }
+    },
+    {
+      "id": "fw-79894932-cb9",
+      "words": 325,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific mechanics and clear three-part organization make this useful; awkward opening fragments and a subjective card-balance aside weaken the factual listing tone."
+      }
+    },
+    {
+      "id": "fw-26754865-a1b",
+      "words": 467,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 2,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific tasting comparisons and a believable Texas voice anchor the review, but the truncated opening and pasted fundraising boilerplate make it read like an unfinished clipping."
+      }
+    },
+    {
+      "id": "fw-8bb2ceac-971",
+      "words": 578,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete hardware and power details make this a credible hands-on report, but repetitive praise, copy errors, and awkward sentences undermine its polish."
+      }
+    },
+    {
+      "id": "fw-3bf728f5-de3",
+      "words": 361,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Specific presidential examples and faithful coverage anchor the review, but it largely endorses Ross’s thesis without scrutiny and asserts contemporary relevance rather than demonstrating it."
+      }
+    },
+    {
+      "id": "fw-ba10d7f7-322",
+      "words": 380,
+      "judge": {
+        "prose": 3,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Distinctive fan humor and specific track criticism feel human, but grammatical slips and a sweeping dismissal of contemporary R&B weaken the finish."
+      }
+    },
+    {
+      "id": "fw-0be63478-17d",
+      "words": 602,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 5,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 0,
+        "strung_count": 0,
+        "notes": "Authentic library-worker warmth and useful kitchen specifics distinguish this review; repeated enthusiasm sometimes substitutes for precise descriptions of flavor and texture."
+      }
+    },
+    {
+      "id": "fw-6b98d51b-6cd",
+      "words": 262,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific pizza and service details support a convincingly disgruntled voice, but awkward phrasing, repeated hunger references, and redundant complaints weaken the prose."
+      }
+    },
+    {
+      "id": "fw-f0df80dd-1c5",
+      "words": 721,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "Affectionate wit and specific episode details make the cross-show comparisons work, but punctuation lapses, awkward phrasing, and a predictable closing question need editing."
+      }
+    },
+    {
+      "id": "fw-47543237-ca0",
+      "words": 1130,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific firsthand criticism and useful role advice make this credible, but repetitive assessments, several awkward phrases, and a promotional closing weaken the craft."
+      }
+    },
+    {
+      "id": "fw-4243eeee-0fa",
+      "words": 1110,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific visual observations and an irreverent personal voice carry the review, though several grammatical stumbles and repetitive dismissals of its shallowness weaken the polish."
+      }
+    },
+    {
+      "id": "fw-3f6ed840-9b7",
+      "words": 1040,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific exhibits convincingly explain cartographic persuasion, but missing-image references and an abrupt final caption leave the feature feeling incompletely adapted for standalone reading."
+      }
+    },
+    {
+      "id": "fw-08ea986e-4e1",
+      "words": 454,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Clearly explains satellite measurement limitations, but relegates India to repetitive, awkward captions and ends with an unintegrated bibliographic dump."
+      }
+    },
+    {
+      "id": "fw-80198e6e-06b",
+      "words": 771,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific historical and operational details anchor a convincing industry overview, but awkward phrasing and a promotional, cliché-heavy closing weaken its editorial polish."
+      }
+    },
+    {
+      "id": "fw-8df73445-f6f",
+      "words": 320,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific dates and institutional history establish a credible local-guide voice, but the demographic inference is unsupported and the retail closing feels tacked on."
+      }
+    },
+    {
+      "id": "fw-dcff052e-470",
+      "words": 348,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific historical context and study findings make an engaging blog post, but the causal insinuation overreaches and the promotional boilerplate weakens the ending."
+      }
+    },
+    {
+      "id": "fw-3490cf4b-46b",
+      "words": 989,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete findings and practical advice make this useful, but conspicuous grammatical errors, repetitive phrasing, and uneven entry development keep it below publication-ready."
+      }
+    },
+    {
+      "id": "fw-39b6ef37-1e3",
+      "words": 669,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Friendly language and concrete historical examples work well, but the missing SARS introduction makes “We got rid of it” misleadingly suggest COVID was eliminated."
+      }
+    },
+    {
+      "id": "fw-0395feea-2a6",
+      "words": 680,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 0,
+        "strung_count": 0,
+        "notes": "Specific archival details and clear brand integration anchor the feature, but the unsupported national impact claim and predictable wings metaphor weaken its ending."
+      }
+    },
+    {
+      "id": "fw-5cc58295-7e1",
+      "words": 400,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete figures and technologies support the optimistic outlook, but an orphaned web prompt, repetitive forecasting, and a canned ending undermine editorial polish."
+      }
+    },
+    {
+      "id": "fw-a9db16b8-3b7",
+      "words": 614,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Specific historical examples strengthen the contextual argument, but cumbersome prose and speculative treatment of translation motives weaken its answer to the central question."
+      }
+    },
+    {
+      "id": "fw-c32e0fc9-0fd",
+      "words": 321,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific coverage gaps make the disappointment persuasive, but awkward phrasing and speculation about VIZ’s awareness weaken an otherwise fair, focused critique."
+      }
+    },
+    {
+      "id": "fw-9086cbf1-e96",
+      "words": 266,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific Budget details and a brisk editorial voice work well, but an overloaded setup sentence, awkward Brexit framing and minor grammatical errors need correction."
+      }
+    },
+    {
+      "id": "fw-d060aeba-b33",
+      "words": 575,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Personal connections and specific quotations give the polemic authority, but cartoonish invective, unsupported fundraising accusations, and a grammatically botched final sentence weaken its finish."
+      }
+    },
+    {
+      "id": "fw-c83db6e4-9cb",
+      "words": 839,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete poisoning details and policy demands make a persuasive case, but repetitive regulatory phrasing, an overlong conclusion, and a dangling mailing-list prompt weaken the finish."
+      }
+    },
+    {
+      "id": "fw-ae7a6386-27d",
+      "words": 772,
+      "judge": {
+        "prose": 3,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific reporting and an authentic, opinionated sportswriter’s voice carry the column, but grammatical slips, a dangling reference, and a stock sign-off need editing."
+      }
+    },
+    {
+      "id": "fw-9223ddc2-f6e",
+      "words": 619,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Authentic enthusiast sarcasm and concrete arithmetic drive the argument, but equating free-app availability with download share weakens its logic; the promised chart is absent."
+      }
+    },
+    {
+      "id": "fw-467dd288-dde",
+      "words": 749,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific workflow details and the understated marital aside make this personable; repetitive explanations, cumbersome sentences, and two comma splices weaken the prose."
+      }
+    },
+    {
+      "id": "fw-4c8e7391-2fe",
+      "words": 493,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete figures and reporting connect economic vulnerability to medicine shortages, but occasional awkward phrasing and an oversimplified closing diagnosis weaken the analysis."
+      }
+    },
+    {
+      "id": "fw-6ca1fe0e-d38",
+      "words": 814,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 1,
+        "notes": "The distinctly human local-column voice and well-integrated details work well, but several overloaded sentences and imprecise formulations blunt the argument."
+      }
+    },
+    {
+      "id": "fw-cdba0a1f-d3d",
+      "words": 852,
+      "judge": {
+        "prose": 3,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 10,
+        "strung_count": 0,
+        "notes": "Specific citations and a candid correction give the column authority, but repeated missing spaces and an overbroad explanation of state immunity undermine publication readiness."
+      }
+    },
+    {
+      "id": "fw-106bc7f8-385",
+      "words": 624,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 5,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 0,
+        "strung_count": 0,
+        "notes": "Concrete field methods and ceramic evidence establish credibility; the unexplained figure reference and lightly developed crossroads interpretation keep this from fully polished publication."
+      }
+    },
+    {
+      "id": "fw-15ba72d9-c0c",
+      "words": 746,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific clinical detail anchors the genotype–phenotype comparison, but contradictory FCD wording, a misleading transporter description, and a repetitive rather than practical ending weaken the commentary."
+      }
+    },
+    {
+      "id": "fw-0b816277-fb2",
+      "words": 336,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Comprehensive, well-organized coverage suits the brochure brief, but generic promotional phrasing and an overloaded final upgrade sentence weaken the finish."
+      }
+    },
+    {
+      "id": "fw-784edb1b-99b",
+      "words": 466,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific paddling details and changing light create an authentic artist’s account, but grammatical slips and a conspicuous dangling modifier undermine the prose."
+      }
+    },
+    {
+      "id": "fw-cde40b90-c2a",
+      "words": 349,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific visual details and useful landmarks anchor the tour, but a comma splice, awkward limb descriptions, and repetitive motion language weaken the prose."
+      }
+    },
+    {
+      "id": "fw-5e0fea0a-d95",
+      "words": 378,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Concrete benefits and pricing make the offer credible, but awkward phrasing, unexplained program naming, and a weak ending keep it from polished sales copy."
+      }
+    },
+    {
+      "id": "fw-f1757419-835",
+      "words": 301,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete achievements, competition dates and photograph descriptions serve experienced bowlers well, but awkward phrasing and an unnamed-club opening weaken the page’s polish and identity."
+      }
+    },
+    {
+      "id": "fw-ccfdd6c7-269",
+      "words": 298,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific classroom details and practical reminders serve parents well, but the repetitive opening, awkward conference wording, and missing sentence spacing need editing."
+      }
+    },
+    {
+      "id": "fw-d5af1a6d-095",
+      "words": 630,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 5,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Comprehensive audit coverage and concrete funding figures anchor the release, but repeated pandemic context and an unlinked closing “here” weaken its finish."
+      }
+    },
+    {
+      "id": "fw-8eedabf0-139",
+      "words": 310,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific expertise, a substantive endorsement and complete booking details fulfil the brief, but the mangled CEO attribution and dense specialisms list need editing."
+      }
+    },
+    {
+      "id": "fw-a725c27c-b20",
+      "words": 678,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific campaign history and an inclusive conduct code lend credibility, but repetitive aims, bureaucratic phrasing and a token closing invitation weaken the welcome."
+      }
+    },
+    {
+      "id": "fw-39f6be41-8f7",
+      "words": 295,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Clearly covers the required admissions and transition information, but grammatical slips, repetitive wording and an awkward decision-process sentence keep it from polished publication."
+      }
+    },
+    {
+      "id": "fw-c9d0304b-6e3",
+      "words": 437,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 1,
+        "notes": "Specific county achievements and lively interview answers make this credible; awkward degree phrasing, agreement errors, and a comma splice keep it from publication-ready polish."
+      }
+    },
+    {
+      "id": "fw-c7551256-155",
+      "words": 536,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Specific service details and personable industry language lend credibility, but awkward phrasing and uneven section organization keep this from polished, publication-ready website copy."
+      }
+    },
+    {
+      "id": "fw-6cd31ae7-be5",
+      "words": 322,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete event details and personable quotes suit a community release, but repeated registration instructions, awkward syntax, and a system-name typo need editing."
+      }
+    },
+    {
+      "id": "fw-5d2badf2-c4b",
+      "words": 450,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The self-critical turn feels candid and fulfills the brief, but cumbersome definitions, repetitive rhetorical questions, and an obvious grammatical slip weaken the prose."
+      }
+    },
+    {
+      "id": "fw-7ef5e186-fca",
+      "words": 358,
+      "judge": {
+        "prose": 3,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Affectionate, specific material details make this feel authentically personal; awkward syntax, a comma splice, and proofreading slips keep the prose below publishable polish."
+      }
+    },
+    {
+      "id": "fw-6a8e31b6-11a",
+      "words": 583,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 1,
+        "notes": "Specific family memories and gentle humor feel authentic; several overloaded sentences and awkward constructions weaken an otherwise warm, faithful reflection."
+      }
+    },
+    {
+      "id": "fw-9fcb9ff8-3dc",
+      "words": 253,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Warm, specific gratitude and prayer requests make this feel genuinely personal; excessive exclamation marks and a few grammatical or awkward phrases weaken the polish."
+      }
+    },
+    {
+      "id": "fw-30d073e7-e6b",
+      "words": 386,
+      "judge": {
+        "prose": 3,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Candid humor and specific medical details make this feel genuinely personal, but awkward phrasing, grammatical slips, and choppy transitions need editorial cleanup."
+      }
+    },
+    {
+      "id": "fw-dd88ccb6-f98",
+      "words": 901,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 8,
+        "strung_count": 0,
+        "notes": "Vivid domestic details and personal memories feel authentic, but tangled syntax weakens the defence of clarity, and the essay substantially exceeds the requested length."
+      }
+    },
+    {
+      "id": "fw-aeb810ba-dec",
+      "words": 425,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific family and customer details ground the freight forecast, but typos, repeated phrasing, and a dangling reference to an absent image weaken the finish."
+      }
+    },
+    {
+      "id": "fw-dc7e4d59-5cb",
+      "words": 391,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific homecoming details and affectionate humor feel genuinely personal; excessive ellipses and a few awkward constructions weaken otherwise engaging, faithful travel-blog prose."
+      }
+    },
+    {
+      "id": "fw-2b6cc5ba-2cf",
+      "words": 424,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific circumstances and self-deprecating humor make the parental attachment convincing, but clunky phrasing and repetitive, sentimental abstractions weaken the closing reflection."
+      }
+    },
+    {
+      "id": "fw-5124a7ca-897",
+      "words": 426,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 1,
+        "notes": "The family’s dinner-to-dessert contrast feels personal and warm, but tangled metaphors and generic closing reflections weaken the insight into how confrontation builds intimacy."
+      }
+    },
+    {
+      "id": "fw-1b866d30-ed6",
+      "words": 406,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific childhood mischief and affectionate humor feel genuine; the strained flower analogy, occasional awkward phrasing, and untidy scripture formatting need editing."
+      }
+    },
+    {
+      "id": "fw-942e7f0f-64e",
+      "words": 259,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific family details and chronology suit a newspaper obituary, but “military rights,” awkward opening phrasing, and appended website boilerplate undermine polish and the ending."
+      }
+    },
+    {
+      "id": "fw-1bfcce13-d81",
+      "words": 289,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Military service and veteran advocacy receive clear emphasis, but the tangled survivor list, misspelled corpsman title, and mechanical errors need copyediting."
+      }
+    },
+    {
+      "id": "fw-fa25db78-347",
+      "words": 370,
+      "judge": {
+        "prose": 3,
+        "natural": 5,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 5,
+        "adherence": 5,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Personal classroom details and pointed indignation make this an authentic letter, but awkward syntax and an overextended closing argument weaken its precision."
+      }
+    },
+    {
+      "id": "fw-fef433ff-bcc",
+      "words": 436,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 2,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 1,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific memories make the endorsement heartfelt and credible, but irrelevant website instructions and placeholder text destroy the ending and undermine its readiness for publication."
+      }
+    },
+    {
+      "id": "fw-c87ea629-a8d",
+      "words": 1071,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Intimate memories and specific documentary reflections make the gratitude credible, but unrelated film blurbs derail the finished letter and spoil its otherwise affecting ending."
+      }
+    },
+    {
+      "id": "fw-793163bf-99c",
+      "words": 991,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 5,
+        "ending": 5,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific football memories and the understated Shankly ending convey genuine devotion, but duplicated praise, inflated claims, and several grammatical slips weaken the prose."
+      }
+    }
+  ]
+}

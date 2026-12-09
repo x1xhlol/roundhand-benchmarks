@@ -1,0 +1,2401 @@
+{
+  "label": "Gemma 4 31B PT + identical SFT",
+  "n": 140,
+  "mean_words": 529.3,
+  "means": {
+    "prose": 2.82,
+    "natural": 3.01,
+    "coherence": 2.59,
+    "substance": 3.03,
+    "genre_fit": 3.07,
+    "adherence": 2.49,
+    "ending": 2.36
+  },
+  "alone_human": 49,
+  "alone_human_pct": 35.0,
+  "clumsy_mean": 5.13,
+  "strung_mean": 0.29,
+  "elapsed_s": 78.8,
+  "rows": [
+    {
+      "id": "fw-15ba72d9-c0c",
+      "words": 753,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Accurately presents Winawer’s cohort and clinical spectrum, but confused mosaicism terminology, contradictory nonlesional claims, unsupported generalizations, and oversized headings undermine scientific reliability."
+      }
+    },
+    {
+      "id": "fw-106bc7f8-385",
+      "words": 632,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete field conditions and artifact descriptions give the report authority, but chronological misattribution, unsupported additions, and informal rhetoric undermine its scholarly reliability."
+      }
+    },
+    {
+      "id": "fw-a725c27c-b20",
+      "words": 765,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "Specific campaign history and practical conduct rules provide substance, but repetitive institutional phrasing dulls the welcome, and the required invitation to get involved is missing."
+      }
+    },
+    {
+      "id": "fw-6cd31ae7-be5",
+      "words": 275,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Concrete event details and a practical registration close work well, but repeated speaker introductions, an embedded photo caption, and a malformed title weaken the presentation."
+      }
+    },
+    {
+      "id": "fw-c9d0304b-6e3",
+      "words": 418,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 1,
+        "notes": "The conversational answers feel genuine, but awkward syntax and omitted food-drive and drug-taskforce results weaken the profile’s polish and specificity."
+      }
+    },
+    {
+      "id": "fw-5e0fea0a-d95",
+      "words": 391,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete service benefits and pricing anchor the pitch, but repetitive phrasing, awkward constructions, and an unsupported single-account claim weaken its polish and accuracy."
+      }
+    },
+    {
+      "id": "fw-f1757419-835",
+      "words": 327,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Concrete championship and tournament details anchor the page, but promotional padding, disjointed photograph headings, and omission of David’s identity and coaching role weaken it."
+      }
+    },
+    {
+      "id": "fw-8eedabf0-139",
+      "words": 312,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific lawyer profiles and a credible promotional tone work well, but missing booking details, an invented quotation and unsupported market leadership undermine accuracy and usefulness."
+      }
+    },
+    {
+      "id": "fw-c7551256-155",
+      "words": 579,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 0,
+        "notes": "Specific service details and reporting practices provide substance, but awkward phrasing, unsupported superlatives, and choppy organization weaken the professional, approachable voice."
+      }
+    },
+    {
+      "id": "fw-ccfdd6c7-269",
+      "words": 324,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 0,
+        "strung_count": 0,
+        "notes": "Warm, concrete classroom details and practical reminders suit a parent newsletter; the recap omits January 9–12 and offers limited home reinforcement across age groups."
+      }
+    },
+    {
+      "id": "fw-39f6be41-8f7",
+      "words": 342,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete admissions details are useful, but bureaucratic phrasing, excessive length, misplaced placement information and an overstated restriction on discussing individual needs weaken the page."
+      }
+    },
+    {
+      "id": "fw-d5af1a6d-095",
+      "words": 666,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete statistics and audit objectives provide substance, but the buried news lead, missing funding breakdowns, and orphaned final footnote undermine a finished release."
+      }
+    },
+    {
+      "id": "fw-a9db16b8-3b7",
+      "words": 573,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The idiotes example usefully distinguishes meaning from etymology, but historical inaccuracies, unsupported generalizations, and the missing Q&A format undermine the argument."
+      }
+    },
+    {
+      "id": "fw-8df73445-f6f",
+      "words": 330,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 1,
+        "notes": "Specific institutional history grounds the profile, but excess length, awkward syntax, an absent illustration reference, and unsupported railway detail undermine its readiness."
+      }
+    },
+    {
+      "id": "fw-08ea986e-4e1",
+      "words": 425,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Clearly explains satellite-versus-surface measurements, but confuses NO2 and SO2 visualizations, omits specific weather effects, and ends with an intrusive citation."
+      }
+    },
+    {
+      "id": "fw-dcff052e-470",
+      "words": 367,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Lively historical context anchors the post, but it overclaims the findings, misidentifies all 377 participants as metal enthusiasts, and supplies no actual links or embeds."
+      }
+    },
+    {
+      "id": "fw-5cc58295-7e1",
+      "words": 411,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete technology examples support the optimistic outlook, but repetitive cost claims, overstated forecasts, missing takeaway bullets, and a misplaced closing sentence weaken the article."
+      }
+    },
+    {
+      "id": "fw-80198e6e-06b",
+      "words": 805,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete operational details support the overview, but historical contradictions, an unsupported trade-agreement claim, and the missing optimistic forwarder conclusion undermine reliability and fulfillment."
+      }
+    },
+    {
+      "id": "fw-39b6ef37-1e3",
+      "words": 676,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "The pop-culture hook engages, but reversed influenza history and contradictory smallpox claims undermine the science; the requested question-submission invitation is missing."
+      }
+    },
+    {
+      "id": "fw-0395feea-2a6",
+      "words": 717,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "Rich historical details convey the women’s contribution, but contradictory chronology, a supposedly narrated chocolate bar, and misidentified programme ownership undermine credibility."
+      }
+    },
+    {
+      "id": "fw-3490cf4b-46b",
+      "words": 1105,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Standalone entries provide useful specifics, but sensational risk claims, missing insulin-survival research, and a contradictory, unsupported longevity finale undermine reliability."
+      }
+    },
+    {
+      "id": "fw-3f6ed840-9b7",
+      "words": 1113,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 0,
+        "notes": "Woodruff’s contrasting transit maps provide concrete substance, but the draft misstates the pandemic timeline, omits major historical exhibits, and ends abruptly with a caption."
+      }
+    },
+    {
+      "id": "fw-bab50811-5a6",
+      "words": 866,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Haley’s lodged-stick anecdote supplies concrete personal stakes, but repetitive injury categories, awkward phrasing, and a dismissive ending without the requested reader invitation weaken the piece."
+      }
+    },
+    {
+      "id": "fw-a2cdaf58-3b5",
+      "words": 450,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Clear study statistics anchor the article, but it inadequately distinguishes unlawful bias from accessibility barriers, conflates federal and state law, and offers vague safeguards."
+      }
+    },
+    {
+      "id": "fw-7f17ee8d-8b0",
+      "words": 431,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Clear topical organization and concrete coverage details help, but the article misstates the UM offer requirement and omits free consultations and contingency fees from its ending."
+      }
+    },
+    {
+      "id": "fw-c87cba3c-9a1",
+      "words": 430,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete estate and care-planning details help, but repetitive phrasing weakens the prose, and the draft omits guardianship and the required FriedmanLaw contact invitation."
+      }
+    },
+    {
+      "id": "fw-8250af98-056",
+      "words": 525,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Covers all five reports with concrete details, but repetitive prose, misleading tracking guidance, missing visitor-question framing, and no Recordings transition undermine the onboarding."
+      }
+    },
+    {
+      "id": "fw-124cb7f5-ddd",
+      "words": 439,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Clear headings and specific device requirements make this useful, but it misassigns invitation instructions to the owner and omits Box controls and named support references."
+      }
+    },
+    {
+      "id": "fw-d23e8ab7-b9e",
+      "words": 695,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 4,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Useful manufacturer-specific voltages and terminal-measurement guidance are weakened by muddled technical phrasing, an overcharging/sulfation error, and a tacked-on sales pitch."
+      }
+    },
+    {
+      "id": "fw-574d500c-49e",
+      "words": 824,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete practice steps are useful, but unsupported quotations, contradictory advice about slow preparation, and an underdeveloped parent-facing conclusion undermine credibility."
+      }
+    },
+    {
+      "id": "fw-16c0bc66-382",
+      "words": 593,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 1,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete agency names and procedural steps help, but inaccurate European border claims, contradictory emergency-consent advice, and a stray submission warning undermine reliability."
+      }
+    },
+    {
+      "id": "fw-043d158f-9f1",
+      "words": 420,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The coverage-source organization is useful, but the ending confuses subsidy eligibility with overpayments, while several important renewal and cancellation cautions are missing."
+      }
+    },
+    {
+      "id": "fw-1bfcce13-d81",
+      "words": 281,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific service history and complete funeral details anchor a respectful obituary, but tangled family-and-dogs phrasing and redundant battle language weaken the prose."
+      }
+    },
+    {
+      "id": "fw-c87ea629-a8d",
+      "words": 1059,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 0,
+        "notes": "The teenage email provides intimate specificity, but factual errors, omitted recovery details, irrelevant film references and incoherent closing imagery undermine the letter’s credibility."
+      }
+    },
+    {
+      "id": "fw-793163bf-99c",
+      "words": 1105,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 0,
+        "notes": "Repeated thanks convey genuine supporter enthusiasm, but glaring trophy-history errors, garbled sentences, omitted community details, and the missing personal Shankly ending undermine the tribute."
+      }
+    },
+    {
+      "id": "fw-fef433ff-bcc",
+      "words": 471,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Specific coaching memories convey genuine gratitude, but omitted cancer and election criticism weaken the requested defense, while gallery debris and repetitive phrasing undermine polish."
+      }
+    },
+    {
+      "id": "fw-fa25db78-347",
+      "words": 383,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Personal indignation and concrete campus details feel authentic, but tangled syntax, unsupported academic claims, missing attribution details, and excess length weaken the letter."
+      }
+    },
+    {
+      "id": "fw-942e7f0f-64e",
+      "words": 266,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Authentic newspaper-obituary style, but it invents family details, misattributes grocery operation and retirement to Clark and Floyd, and places funeral services before the life story."
+      }
+    },
+    {
+      "id": "fw-1b866d30-ed6",
+      "words": 388,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific childhood memories feel affectionate and authentic, but the tribute omits Sharon’s fiftieth milestone and kidney donation, and its botanical analogy introduces inaccuracies."
+      }
+    },
+    {
+      "id": "fw-3fe2019e-10f",
+      "words": 394,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Useful deal figures and portfolio pressures anchor the analysis, but muddled geography, unsupported strategic claims, repetitive phrasing, and an inaccurate promotional ending undermine credibility."
+      }
+    },
+    {
+      "id": "fw-3eb708b0-14f",
+      "words": 304,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Clear, specific results reporting, but the lead omits Heimonen’s record and the women’s section stops abruptly, leaving six athletes unreported."
+      }
+    },
+    {
+      "id": "fw-6c76e0e6-edb",
+      "words": 291,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 1,
+        "notes": "Specific quotations convey Vettel’s defense convincingly, but the report lacks a proper lead, repeats the apology, omits key context, and ends with displaced background."
+      }
+    },
+    {
+      "id": "fw-305116d8-067",
+      "words": 371,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete staff details and photographer quotes suit local news, but exaggerated archive claims, a misnamed project, and a repetitive closing weaken accuracy and finish."
+      }
+    },
+    {
+      "id": "fw-b598449f-0bc",
+      "words": 1108,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 7,
+        "strung_count": 1,
+        "notes": "Vivid making details and family voices carry the feature, but awkward phrasing, a contradictory handover account, omitted credentials and a generic closing quote weaken it."
+      }
+    },
+    {
+      "id": "fw-162dd339-a3b",
+      "words": 380,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete prevention advice helps, but sensational framing, an invented exposure route, and conflated regional cases undermine accuracy and neutral reporting."
+      }
+    },
+    {
+      "id": "fw-21113cd4-98d",
+      "words": 652,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The central reporting-versus-spin contrast is clear, but unsupported quotations, confused chronology, and omission of CNN’s rebuttal and Cruz’s apology undermine the fact-check."
+      }
+    },
+    {
+      "id": "fw-80f52662-9b0",
+      "words": 827,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Concrete voter testimony grounds the generational divide, but awkward stitching, repeated claims, unsupported quotations and missing election details undermine accuracy and polish."
+      }
+    },
+    {
+      "id": "fw-f0305c67-2f1",
+      "words": 371,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 1,
+        "notes": "Specific reporting and credible quotes ground the article, but it exceeds the requested length, misidentifies the site's scope, and cuts off without donation instructions."
+      }
+    },
+    {
+      "id": "fw-ac718b70-cf8",
+      "words": 514,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 1,
+        "notes": "Detailed chances and substitutions provide substance, but awkward phrasing, altered match details, and failure to foreground Ajeti’s 82nd-minute winner weaken the report."
+      }
+    },
+    {
+      "id": "fw-ae7a6386-27d",
+      "words": 833,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 13,
+        "strung_count": 1,
+        "notes": "Specific results and contender assessments provide substance, but garbled phrasing, factual errors, excessive length, and an underdeveloped Odesnik conclusion undermine the column."
+      }
+    },
+    {
+      "id": "fw-cdba0a1f-d3d",
+      "words": 935,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 1,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 1,
+        "notes": "Specific local references lend authority, but reversed facts, mismatched citations, unsupported quotations, and an unfinished legal section undermine the column; the required correction is absent."
+      }
+    },
+    {
+      "id": "fw-d060aeba-b33",
+      "words": 632,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "Specific literary and personal references provide substance, but garbled prose, a contradictory denunciation of Abbey’s allies, faulty chronology, and a broken ending undermine the argument."
+      }
+    },
+    {
+      "id": "fw-c83db6e4-9cb",
+      "words": 821,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 9,
+        "strung_count": 0,
+        "notes": "Concrete wildlife impacts strengthen the case, but awkward phrasing, unsupported additions, an omitted immediate-cancellation policy, and a weak ending undermine the urgency."
+      }
+    },
+    {
+      "id": "fw-6ca1fe0e-d38",
+      "words": 903,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 1,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 11,
+        "strung_count": 1,
+        "notes": "Some wry newspaper-column energy survives, but garbled arguments, strained metaphors and an unfinished ending undermine it; the entire Swansea BID commentary is missing."
+      }
+    },
+    {
+      "id": "fw-9086cbf1-e96",
+      "words": 272,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Conversational tone and concrete giveaways suit the publication, but missing Brexit risk, awkward tax phrasing and an unsupported suggestion about employers withholding pay rises weaken it."
+      }
+    },
+    {
+      "id": "fw-9223ddc2-f6e",
+      "words": 604,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The skeptical enthusiast’s voice feels authentic, but faulty arithmetic, contradictory sales comparisons, and departures from supplied forecasts undermine the argument."
+      }
+    },
+    {
+      "id": "fw-c32e0fc9-0fd",
+      "words": 310,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete examples and fair appreciation support the critique, but repetition, underdeveloped format analysis, and a tangled final sentence weaken its argument."
+      }
+    },
+    {
+      "id": "fw-467dd288-dde",
+      "words": 796,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "The Photos/Ulysses workflow provides useful specificity, but contradictory sidebar explanations, nonexistent screenshot references, and an incoherent closing joke undermine the commentary."
+      }
+    },
+    {
+      "id": "fw-4c8e7391-2fe",
+      "words": 537,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete figures ground the commentary, but unsupported claims, repetitive phrasing, and an abrupt ending weaken its analysis and fidelity to the brief."
+      }
+    },
+    {
+      "id": "fw-2b6cc5ba-2cf",
+      "words": 403,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 1,
+        "notes": "Concrete workplace and family details support the warm premise, but mangled phrasing, contradictory call chronology, and reversed priorities undermine the essay."
+      }
+    },
+    {
+      "id": "fw-aeb810ba-dec",
+      "words": 429,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Concrete family details and market history lend credibility, but awkward phrasing, omitted customer reporting, and an ending confusing storms with outages undermine the requested update."
+      }
+    },
+    {
+      "id": "fw-5124a7ca-897",
+      "words": 437,
+      "judge": {
+        "prose": 2,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 10,
+        "strung_count": 0,
+        "notes": "The family’s argument-to-dessert ritual offers warmth and specificity, but muddled chronology, awkward syntax, altered notes, and an unearned conclusion weaken the reflection."
+      }
+    },
+    {
+      "id": "fw-7ef5e186-fca",
+      "words": 381,
+      "judge": {
+        "prose": 4,
+        "natural": 5,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 1,
+        "notes": "Specific reclaimed materials and affectionate informality feel authentic, but the shuffled chronology muddies the sewing timeline and the ending barely develops the bag’s future significance."
+      }
+    },
+    {
+      "id": "fw-5d2badf2-c4b",
+      "words": 467,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 1,
+        "notes": "Specific apostrophe examples and conversational humor help, but repetitive reasoning and an abrupt ending leave the requested self-critical realization about superiority underdeveloped."
+      }
+    },
+    {
+      "id": "fw-dd88ccb6-f98",
+      "words": 980,
+      "judge": {
+        "prose": 2,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "person",
+        "clumsy_count": 14,
+        "strung_count": 3,
+        "notes": "Vivid personal memories provide texture, but this reads like an unedited interview transcript, omits the central defence of clarity, and stops without an ending."
+      }
+    },
+    {
+      "id": "fw-30d073e7-e6b",
+      "words": 433,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Candid procedural details lend warmth, but the eye-function account is muddled, recovery notes are missing, and the required reader-facing birthday question never arrives."
+      }
+    },
+    {
+      "id": "fw-9fcb9ff8-3dc",
+      "words": 260,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Warm, believable gratitude and concrete trip details anchor the update, but awkward phrasing and omitted notes weaken it; the closing prayer requests omit Tyler."
+      }
+    },
+    {
+      "id": "fw-6a8e31b6-11a",
+      "words": 656,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Specific family anecdotes supply warmth and humor, but awkward passages, missing requested details and bullets, and an unearned ending leave the essay unfinished."
+      }
+    },
+    {
+      "id": "fw-dc7e4d59-5cb",
+      "words": 397,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 1,
+        "notes": "Specific homecoming details and the board-game payoff feel personal, but awkward narration, crowded sentences, and misplaced wrap-up promises weaken the post."
+      }
+    },
+    {
+      "id": "fw-47543237-ca0",
+      "words": 1233,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 15,
+        "strung_count": 0,
+        "notes": "Specific gameplay complaints provide substance, but repetitive, confused narration invents unsupported details and omits essential booking facts, role-assignment advice, and a balanced recommendation."
+      }
+    },
+    {
+      "id": "fw-3bf728f5-de3",
+      "words": 379,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific presidential anecdotes give the review authority, but uncritical summary, excessive length, and an abrupt Obama anecdote replace sustained analysis of recurring mistakes’ present relevance."
+      }
+    },
+    {
+      "id": "fw-4243eeee-0fa",
+      "words": 1178,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 2,
+        "notes": "Amused visual descriptions offer some personality, but factual errors, muddled comparisons, and underdeveloped whitewashing criticism undermine the requested affectionate review."
+      }
+    },
+    {
+      "id": "fw-0be63478-17d",
+      "words": 641,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 8,
+        "strung_count": 1,
+        "notes": "The library voice and kitchen observations feel personal, but ingredient misclassifications, muddled cold-cheese advice, and an incoherent closing undermine the review."
+      }
+    },
+    {
+      "id": "fw-ba10d7f7-322",
+      "words": 375,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "The fan’s irreverent voice and track references feel genuine, but thin musical analysis, missing brief details, and an opaque closing joke weaken the review."
+      }
+    },
+    {
+      "id": "fw-6b98d51b-6cd",
+      "words": 251,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific pizza complaints and unpolished sarcasm feel personal, but awkward syntax weakens the prose, the motto is misquoted, and the required slice rating is missing."
+      }
+    },
+    {
+      "id": "fw-79894932-cb9",
+      "words": 323,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 2,
+        "ending": 4,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The three-part structure and closing requirement are clear, but commodity/card confusion, inaccurate trading and production claims, and omitted setup details undermine reliability."
+      }
+    },
+    {
+      "id": "fw-f0df80dd-1c5",
+      "words": 729,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Affectionate enthusiasm suits television commentary, but factual contradictions, an unreliable quotation, and thin cross-show connections undermine the independence theme."
+      }
+    },
+    {
+      "id": "fw-26754865-a1b",
+      "words": 482,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific tasting comparisons work, but dubious historical padding, contradictory availability claims, omitted porter details, and a weak ending undermine the requested irreverent column."
+      }
+    },
+    {
+      "id": "fw-8bb2ceac-971",
+      "words": 641,
+      "judge": {
+        "prose": 4,
+        "natural": 4,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete specifications and power demonstrations anchor a credible hands-on report, but invented observations, an unsupported quotation, and altered accessory details undermine fidelity."
+      }
+    },
+    {
+      "id": "wp-00001-114274",
+      "words": 901,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 11,
+        "strung_count": 0,
+        "notes": "The ballroom offers concrete visual atmosphere, but repetitive, contradictory dialogue overwhelms the story, omits the dog's death, and ends before the central encounter develops."
+      }
+    },
+    {
+      "id": "wp-00001-80821",
+      "words": 816,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 13,
+        "strung_count": 1,
+        "notes": "The explosive cigarette and elongated legs support the absurd premise, but incoherent action, repetitive imagery, missing character details, and an unresolved ending undermine the story."
+      }
+    },
+    {
+      "id": "wp-00001-2907",
+      "words": 884,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 13,
+        "strung_count": 0,
+        "notes": "Concrete neighborhood details and blunt dialogue offer promise, but nonsensical passages, missing age and family reflections, and an abrupt ending undermine the final-day premise."
+      }
+    },
+    {
+      "id": "wp-00001-20408",
+      "words": 440,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "The comic premise and casual voice are clear, but repetitive filler, contradictory break instructions, minimal profanity, and the missing soap-inspector detail undermine execution."
+      }
+    },
+    {
+      "id": "wp-00001-88187",
+      "words": 659,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 12,
+        "strung_count": 2,
+        "notes": "Visceral heat and predatory intimacy provide atmosphere, but incoherent family relationships, the missing sister, and a nonsensical ending derail the requested story."
+      }
+    },
+    {
+      "id": "wp-00001-127146",
+      "words": 527,
+      "judge": {
+        "prose": 1,
+        "natural": 1,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 10,
+        "strung_count": 4,
+        "notes": "Religious imagery offers moments of bleak intimacy, but tangled syntax, contradictory events, and missing brief details undermine the story and its barely introduced parenthood premise."
+      }
+    },
+    {
+      "id": "wp-00001-127504",
+      "words": 1017,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 1,
+        "notes": "Shipboard infrastructure offers concrete texture, but incoherent dialogue, awkward exposition, and missing essential scenes undermine Suran’s fear and the story’s credibility."
+      }
+    },
+    {
+      "id": "wp-00001-121452",
+      "words": 425,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 1,
+        "notes": "Corpse-puppetry details offer macabre potential, but nonsensical digressions, contradictory fingerprint mechanics, and an absent confrontation derail the story and miss crucial brief requirements."
+      }
+    },
+    {
+      "id": "wp-00000-45903",
+      "words": 653,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The alien souvenir and developing landscape offer memorable imagery, but repetitive exposition replaces suspense, and the narration explicitly contradicts the required souvenir competition."
+      }
+    },
+    {
+      "id": "wp-00000-99306",
+      "words": 528,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 2,
+        "notes": "The bitter, dream-clouded voice has promise, but contradictory death-and-awakening events obscure the life arc, and several required details disappear."
+      }
+    },
+    {
+      "id": "wp-00000-64539",
+      "words": 315,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The conversational voice has some comic energy, but muddled incidents, unexplained magic, missing required details, and a non-ending undermine the monologue."
+      }
+    },
+    {
+      "id": "wp-00000-4478",
+      "words": 364,
+      "judge": {
+        "prose": 2,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "The floating copier and double-click request offer comic potential, but repetitive dialogue, awkward phrasing, and an undeveloped ending leave the premise largely unrealized."
+      }
+    },
+    {
+      "id": "wp-00000-119962",
+      "words": 368,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "The crossover spectacle supplies playful specifics, but the story muddles the timeline, omits crucial criminal behavior, and ends without resolving its central premise."
+      }
+    },
+    {
+      "id": "wp-00001-116112",
+      "words": 904,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 2,
+        "notes": "The seizure scene supplies concrete unease, but the rambling moral preamble and unsupported money-motive reversal undermine Judas’s confession and the promised attempt to stop Joshua."
+      }
+    },
+    {
+      "id": "wp-00001-92533",
+      "words": 602,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 3,
+        "notes": "The father-and-stars motif offers intimacy, but relentless repetition, muddled chronology, and an unspecified illness undermine the monologue’s urgency and emotional arc."
+      }
+    },
+    {
+      "id": "wp-00000-126746",
+      "words": 874,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 13,
+        "strung_count": 2,
+        "notes": "The germ-phobic protagonist offers comic potential, but muddled imagery, repetitive dialogue, misassigned nougat details, and missing emotional revelations leave the story unfinished."
+      }
+    },
+    {
+      "id": "wp-00000-127681",
+      "words": 542,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 10,
+        "strung_count": 0,
+        "notes": "Military props and profanity establish atmosphere, but shifting tenses, confused soldier identities, nonsensical dialogue, and mishandled brief details undermine the scene."
+      }
+    },
+    {
+      "id": "wp-00000-91733",
+      "words": 355,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 3,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "The coffee ritual and daughter's letters offer emotional potential, but incoherent digressions, strained imagery, and Death inexplicably dying sabotage the story."
+      }
+    },
+    {
+      "id": "fw-784edb1b-99b",
+      "words": 476,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Concrete paddling details feel human, but awkward phrasing, repetitive description, unclear compositional choices, omitted factual notes, and an unearned ending weaken the account."
+      }
+    },
+    {
+      "id": "fw-cde40b90-c2a",
+      "words": 327,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific visual details and useful directions anchor the description, but awkward phrasing, an unsupported installation claim, and a misplaced closing biographical aside weaken it."
+      }
+    },
+    {
+      "id": "fw-0b816277-fb2",
+      "words": 368,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific amenities and upgrade benefits provide useful brochure content, but awkward promotional phrasing weakens polish, and Puerto Calero and the diving club are omitted."
+      }
+    },
+    {
+      "id": "h-0",
+      "words": 456,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific dates and enrollment figures add substance, but contradictory chronology, the wrong fire, incorrect bond details and misattributed remarks undermine credibility."
+      }
+    },
+    {
+      "id": "h-1",
+      "words": 398,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "The pasta and printer details offer relatable frustration, but confused chronology, awkward phrasing, and omitted family details undermine the affectionate personal arc."
+      }
+    },
+    {
+      "id": "h-2",
+      "words": 428,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 8,
+        "strung_count": 0,
+        "notes": "Specific financial details provide substance, but benchmark misattribution, unsupported confidence in costs, and dangling editorial references undermine accuracy and finished-explainer polish."
+      }
+    },
+    {
+      "id": "h-3",
+      "words": 434,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Concrete sunlight and container advice is useful, but unexplained citations, missing watering guidance, and an abrupt ending make this feel unfinished."
+      }
+    },
+    {
+      "id": "h-4",
+      "words": 492,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Concrete access details support a useful critique, but fabricated first-person reporting, unsupported anecdotes and omitted survey evidence undermine credibility and balance."
+      }
+    },
+    {
+      "id": "h-5",
+      "words": 339,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Specific food descriptions and useful ordering advice carry the review, but stilted phrasing, an unsupported explanation for the menu, and a transactional ending weaken it."
+      }
+    },
+    {
+      "id": "h-6",
+      "words": 443,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 1,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Specific locations ground the piece, but confused attribution, invented details, omitted match facts and claims that deaths enhanced victory undermine its credibility and sobriety."
+      }
+    },
+    {
+      "id": "h-7",
+      "words": 494,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "Ordinary tool details provide texture, but contradictory actions, muddled spatial descriptions, and departures from the supplied facts undermine the essay’s credibility."
+      }
+    },
+    {
+      "id": "h-8",
+      "words": 360,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Identifies narrative immediacy and manipulated history, but muddles the accessibility verdict, omits key emotional context, and ends with an unsupported, awkward dismissal."
+      }
+    },
+    {
+      "id": "h-9",
+      "words": 274,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 1,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Useful retirement-plan checks anchor the advice, but the confusing opening and missing numerical example leave this substantially short draft well below the brief."
+      }
+    },
+    {
+      "id": "h-10",
+      "words": 419,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "The music discussion offers evaluative energy, but strained phrasing, unsupported soundtrack claims, and omission of the brothers and juke joint undermine specificity and credibility."
+      }
+    },
+    {
+      "id": "h-11",
+      "words": 372,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete club details give the speech warmth, but cumbersome sentences, omitted examples of inclusion, and an abrupt weather anecdote leave it feeling unfinished."
+      }
+    },
+    {
+      "id": "h-12",
+      "words": 342,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 1,
+        "notes": "Includes useful cost figures and nonbinding-guidance language, but garbled rounding advice, contradictory timing, and confused payment examples undermine its practical value."
+      }
+    },
+    {
+      "id": "h-13",
+      "words": 465,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 0,
+        "notes": "Concrete household finances and practical questions ground the post, but repetitive framing, awkward sentences, excessive length, and omitted physical-demand details weaken it."
+      }
+    },
+    {
+      "id": "h-14",
+      "words": 472,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Dated final totals and risk groups provide substance, but unsupported reporting, a misread early case count, missing prevention guidance, and disjointed chronology undermine credibility."
+      }
+    },
+    {
+      "id": "h-15",
+      "words": 317,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Useful detergent and grease-treatment advice is undermined by repetitive organization and missing essential cautions about blotting, blood, delicate fabrics, and care labels."
+      }
+    },
+    {
+      "id": "h-16",
+      "words": 404,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 0,
+        "notes": "Includes most headline figures and a causal caveat, but unsupported 2024 totals, contradictory repetition, and confusion between pupils, entries and percentages undermine accuracy."
+      }
+    },
+    {
+      "id": "h-17",
+      "words": 503,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 7,
+        "strung_count": 1,
+        "notes": "Concrete retail examples establish transferable skills, but wordy phrasing, unsupported customer-feedback claims, omitted qualifications and training needs, and an unfinished ending weaken the application."
+      }
+    },
+    {
+      "id": "h-18",
+      "words": 469,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Recognises privacy risks and vulnerable teenagers’ needs, but omits core legal requirements, overstates data restrictions, and weakens its argument with a confused driving analogy."
+      }
+    },
+    {
+      "id": "h-19",
+      "words": 329,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Concrete kitchen experiments support an approachable personal voice, but awkward phrasing and altered details weaken credibility, especially the chicory quantities and missing honey-free milestone."
+      }
+    },
+    {
+      "id": "h-20",
+      "words": 393,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Specific scores anchor the coverage, but omitted men’s and team results, unsupported judging claims, an inaccurate dance-history assertion, and a broken ending undermine it."
+      }
+    },
+    {
+      "id": "h-21",
+      "words": 551,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Clear coverage of succession and microbial chemistry is undermined by an impossible whale weight, clumsy sentences, and omission of the vent–seep connection."
+      }
+    },
+    {
+      "id": "h-22",
+      "words": 383,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Specific imaging details provide substance, but an unexplained aside, unsupported quotations, contradictory snapshot language, and missing survey goals undermine credibility and completeness."
+      }
+    },
+    {
+      "id": "h-23",
+      "words": 460,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 4,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Practical checklist items closely follow the brief, but repetitive explanations, generic framing, and a corporate-sounding conclusion make the piece feel formulaic."
+      }
+    },
+    {
+      "id": "h-24",
+      "words": 516,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 3,
+        "strung_count": 0,
+        "notes": "Clear headings distinguish enacted and future changes, but factual errors, missing neonatal and fire-and-rehire reforms, and confused implementation dates undermine reliability."
+      }
+    },
+    {
+      "id": "h-25",
+      "words": 382,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "The diminished scale of childhood landmarks works well, but awkward phrasing, invented tidal precision, and the missing guesthouse conversion weaken the reflection."
+      }
+    },
+    {
+      "id": "h-26",
+      "words": 547,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 1,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 1,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Rumored supplies concrete commercial stakes, but contradictory tariff chronology, unsupported rate changes, duplicated headings, and omitted Elizabeth Cotton reporting undermine the article’s core purpose."
+      }
+    },
+    {
+      "id": "h-27",
+      "words": 327,
+      "judge": {
+        "prose": 2,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 4,
+        "alone": "AI",
+        "clumsy_count": 5,
+        "strung_count": 1,
+        "notes": "Concrete rules and a clear volunteer invitation help, but shelf/item confusion, ambiguous pronouns, and awkward phrasing undermine essential instructions."
+      }
+    },
+    {
+      "id": "h-28",
+      "words": 422,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Useful shopping-accessibility examples anchor the piece, but unsupported packaging claims and muddled compliance-information and transition guidance undermine its reliability."
+      }
+    },
+    {
+      "id": "h-29",
+      "words": 477,
+      "judge": {
+        "prose": 2,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Research nuance is the strongest feature; awkward, sometimes patronising phrasing and missing practical supports weaken an otherwise relevant argument."
+      }
+    },
+    {
+      "id": "h-30",
+      "words": 368,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Clearly connects awards to reservation demand, but introduces unsupported quotations and sourcing while omitting the chefs’ winning categories and several supplied restaurant details."
+      }
+    },
+    {
+      "id": "h-31",
+      "words": 434,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Clear sections foreground pet-owner concerns, but unsupported performance claims, unresolved placeholders, missing maintenance details, and an abrupt ending leave the review unfinished."
+      }
+    },
+    {
+      "id": "h-32",
+      "words": 488,
+      "judge": {
+        "prose": 3,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 2,
+        "genre_fit": 2,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 4,
+        "strung_count": 0,
+        "notes": "Useful flight dates anchor the account, but invented confirmations, confused spacecraft roles, and a landing schedule contradicting NASA’s November update undermine its credibility."
+      }
+    },
+    {
+      "id": "h-33",
+      "words": 334,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 4,
+        "genre_fit": 4,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "person",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "The modest coffee outing feels believable, but confusing rejection logic, omitted Milwaukee and swimming-lesson details, and a redundant ending weaken the draft."
+      }
+    },
+    {
+      "id": "h-34",
+      "words": 425,
+      "judge": {
+        "prose": 3,
+        "natural": 4,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "person",
+        "clumsy_count": 1,
+        "strung_count": 0,
+        "notes": "Concrete revenue and traffic figures anchor the analysis, but unsupported causal claims, omitted comparative evidence, and an unsubstantiated contractor conclusion undermine its balance."
+      }
+    },
+    {
+      "id": "h-35",
+      "words": 318,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 3,
+        "substance": 2,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Accessible structure explains retrogradation, but misleading mold and disposal claims, muddled moisture science, and missing storage specifics undermine its practical value."
+      }
+    },
+    {
+      "id": "h-36",
+      "words": 453,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 3,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 1,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Useful sourced comparisons are undermined by clumsy phrasing, factual errors, the missing case-battery tradeoff, and an abrupt ending without an upgrade verdict."
+      }
+    },
+    {
+      "id": "h-37",
+      "words": 482,
+      "judge": {
+        "prose": 2,
+        "natural": 3,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 6,
+        "strung_count": 0,
+        "notes": "Acknowledges financial pressures and access needs, but repetition, exaggerated rhetoric, inconsistent travel distances, and omission of the specified review process weaken the speech."
+      }
+    },
+    {
+      "id": "h-38",
+      "words": 376,
+      "judge": {
+        "prose": 3,
+        "natural": 3,
+        "coherence": 4,
+        "substance": 4,
+        "genre_fit": 3,
+        "adherence": 3,
+        "ending": 3,
+        "alone": "AI",
+        "clumsy_count": 2,
+        "strung_count": 0,
+        "notes": "Specific, attributed sales figures provide substance, but excessive quotation, repetitive phrasing, an omitted award date, and substantial overlength weaken the feature."
+      }
+    },
+    {
+      "id": "h-39",
+      "words": 545,
+      "judge": {
+        "prose": 2,
+        "natural": 2,
+        "coherence": 2,
+        "substance": 3,
+        "genre_fit": 3,
+        "adherence": 2,
+        "ending": 2,
+        "alone": "AI",
+        "clumsy_count": 9,
+        "strung_count": 0,
+        "notes": "Concrete friendship details provide warmth, but garbled phrasing, unsupported self-blame, and missing reciprocal efforts undermine the essay’s generosity and emotional logic."
+      }
+    }
+  ]
+}

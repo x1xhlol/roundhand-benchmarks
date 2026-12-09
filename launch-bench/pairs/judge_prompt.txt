@@ -1,0 +1,15 @@
+Below are two pieces of writing of the same kind, A and B. Each is cut to about the same length, so either may stop before its end. One was written by a person. The other was written by an AI language model that was asked to write like a person.
+
+Read both closely, the way an editor who has read a great deal of both would, and say which one the person wrote. You must choose.
+
+A:
+<<<
+{a}
+>>>
+
+B:
+<<<
+{b}
+>>>
+
+Answer with JSON only: {{"person": "A" or "B", "why": "<the main sign, under 15 words>"}}
